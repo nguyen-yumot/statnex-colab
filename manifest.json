@@ -1491,6 +1491,30 @@
    "table": "12_utility/categorical_conversion.csv"
   },
   {
+   "path": "notebooks/12_utility/combine_variables_mean_of_three_ratings.ipynb",
+   "example": "edu_rating_mean_present",
+   "method_id": "combine_variables",
+   "method": "Compute from Variables",
+   "title": "A campaign in 20 stores: the mean of three ratings",
+   "table": "12_utility/combine_variables.csv"
+  },
+  {
+   "path": "notebooks/12_utility/combine_variables_purchase_rate.ipynb",
+   "example": "edu_conversion_rate",
+   "method_id": "combine_variables",
+   "method": "Compute from Variables",
+   "title": "A campaign in 20 stores: purchases as a percentage of visitors",
+   "table": "12_utility/combine_variables.csv"
+  },
+  {
+   "path": "notebooks/12_utility/combine_variables_sales_after_minus_before.ipynb",
+   "example": "edu_campaign_difference",
+   "method_id": "combine_variables",
+   "method": "Compute from Variables",
+   "title": "A campaign in 20 stores: sales after minus before",
+   "table": "12_utility/combine_variables.csv"
+  },
+  {
    "path": "notebooks/12_utility/data_transformation_box_cox_transformation.ipynb",
    "example": "edu_baseball_boxcox",
    "method_id": "data_transformation",
@@ -1531,6 +1555,14 @@
    "table": "12_utility/eigen_decomposition.csv"
   },
   {
+   "path": "notebooks/12_utility/expand_counts.ipynb",
+   "example": "edu_survey_counts_to_cases",
+   "method_id": "expand_counts",
+   "method": "Expand Counts to Rows",
+   "title": "A table of counts: one row for each of 120 people",
+   "table": "12_utility/expand_counts.csv"
+  },
+  {
    "path": "notebooks/12_utility/matrix_inverse_matrix_inversion.ipynb",
    "example": "edu_baseball_correlation_inverse",
    "method_id": "matrix_inverse",
@@ -1569,6 +1601,94 @@
    "method": "Propensity Score Matching",
    "title": "Did the influencer ad cause purchases? Matched pairs",
    "table": "12_utility/propensity_score_matching.csv"
+  },
+  {
+   "path": "notebooks/12_utility/recode_values_999_to_blank.ipynb",
+   "example": "edu_visits_missing_code",
+   "method_id": "recode_values",
+   "method": "Recode Values",
+   "title": "Survey answers: the code 999 to blank",
+   "table": "12_utility/recode_values.csv"
+  },
+  {
+   "path": "notebooks/12_utility/recode_values_words_to_1_2_3.ipynb",
+   "example": "edu_satisfaction_to_scores",
+   "method_id": "recode_values",
+   "method": "Recode Values",
+   "title": "Survey answers: satisfaction to 1, 2, 3",
+   "table": "12_utility/recode_values.csv"
+  },
+  {
+   "path": "notebooks/12_utility/recode_values_yes_and_no_to_1_and_0.ipynb",
+   "example": "edu_repurchase_to_01",
+   "method_id": "recode_values",
+   "method": "Recode Values",
+   "title": "Survey answers: Yes and No to 1 and 0",
+   "table": "12_utility/recode_values.csv"
+  },
+  {
+   "path": "notebooks/12_utility/select_rows_east_and_west_only.ipynb",
+   "example": "edu_stores_two_regions",
+   "method_id": "select_rows",
+   "method": "Select Rows",
+   "title": "30 stores: keep the East and West regions",
+   "table": "12_utility/select_rows.csv"
+  },
+  {
+   "path": "notebooks/12_utility/select_rows_sales_of_50_or_more.ipynb",
+   "example": "edu_stores_sales_range",
+   "method_id": "select_rows",
+   "method": "Select Rows",
+   "title": "30 stores: weekly sales of 50 or more",
+   "table": "12_utility/select_rows.csv"
+  },
+  {
+   "path": "notebooks/12_utility/sort_rows_by_year_and_month.ipynb",
+   "example": "edu_monthly_sales_by_date",
+   "method_id": "sort_rows",
+   "method": "Sort Rows",
+   "title": "24 months of sales: sort by year and month",
+   "table": "12_utility/sort_rows.csv"
+  },
+  {
+   "path": "notebooks/12_utility/sort_rows_largest_sales_first.ipynb",
+   "example": "edu_monthly_sales_top",
+   "method_id": "sort_rows",
+   "method": "Sort Rows",
+   "title": "24 months of sales: largest first",
+   "table": "12_utility/sort_rows.csv"
+  },
+  {
+   "path": "notebooks/12_utility/stack_columns_customer_column_kept.ipynb",
+   "example": "edu_monthly_spending_long",
+   "method_id": "stack_columns",
+   "method": "Stack Columns",
+   "title": "Three months of spending: stack the month columns",
+   "table": "12_utility/stack_columns.csv"
+  },
+  {
+   "path": "notebooks/12_utility/stack_columns_row_number_blanks_kept.ipynb",
+   "example": "edu_monthly_spending_by_row",
+   "method_id": "stack_columns",
+   "method": "Stack Columns",
+   "title": "Three months of spending: the row number in place of the customer",
+   "table": "12_utility/stack_columns.csv"
+  },
+  {
+   "path": "notebooks/12_utility/unstack_column_a_column_for_each_design.ipynb",
+   "example": "edu_designs_as_columns",
+   "method_id": "unstack_column",
+   "method": "Unstack a Column",
+   "title": "Sales of three designs: a column for each design",
+   "table": "12_utility/unstack_column.csv"
+  },
+  {
+   "path": "notebooks/12_utility/unstack_column_lined_up_by_week.ipynb",
+   "example": "edu_designs_by_week",
+   "method_id": "unstack_column",
+   "method": "Unstack a Column",
+   "title": "Sales of three designs: lined up by week",
+   "table": "12_utility/unstack_column.csv"
   },
   {
    "path": "notebooks/13_sample_size/sample_size__effect_sizes_log_rank_test.ipynb",
