@@ -71,7 +71,7 @@
    "example": "edu_iris_setosa_descriptives",
    "method_id": "descriptive_statistics",
    "method": "Descriptive Statistics",
-   "title": "A typical ZipEats order: mean, SD, SE and interval",
+   "title": "A typical App A order: mean, SD, SE and interval",
    "table": "01_basic/descriptive_statistics.csv"
   },
   {
@@ -215,7 +215,7 @@
    "example": "edu_iris_setosa_pairs",
    "method_id": "scatter_matrix",
    "method": "Scatter Plot Matrix",
-   "title": "50 ZipEats orders: every pair of measures plotted",
+   "title": "50 App A orders: every pair of measures plotted",
    "table": "01_basic/scatter_matrix.csv"
   },
   {
@@ -271,7 +271,7 @@
    "example": "edu_iris_mean_ci",
    "method_id": "one_sample_mean_ci",
    "method": "Confidence Interval Estimation for the Mean",
-   "title": "ZipEats pitch claims: mean intervals from 50 raw orders",
+   "title": "App A pitch claims: mean intervals from 50 raw orders",
    "table": "02_one_sample/one_sample_mean_ci.csv"
   },
   {
@@ -279,7 +279,7 @@
    "example": "edu_iris_mean_ci_summary",
    "method_id": "one_sample_mean_ci",
    "method": "Confidence Interval Estimation for the Mean",
-   "title": "ZipEats pitch claims: mean intervals from a summary",
+   "title": "App A pitch claims: mean intervals from a summary",
    "table": "02_one_sample/one_sample_mean_ci__summary.csv"
   },
   {
@@ -343,7 +343,7 @@
    "example": "edu_iris_setosa_spread",
    "method_id": "one_sample_variance_ci",
    "method": "Confidence Interval Estimation for the Variance",
-   "title": "ZipEats delivery spread: interval from 50 raw orders",
+   "title": "App A delivery spread: interval from 50 raw orders",
    "table": "02_one_sample/one_sample_variance_ci.csv"
   },
   {
@@ -351,7 +351,7 @@
    "example": "edu_iris_setosa_spread_summary",
    "method_id": "one_sample_variance_ci",
    "method": "Confidence Interval Estimation for the Variance",
-   "title": "ZipEats delivery spread: interval from a summary",
+   "title": "App A delivery spread: interval from a summary",
    "table": "02_one_sample/one_sample_variance_ci__summary.csv"
   },
   {
